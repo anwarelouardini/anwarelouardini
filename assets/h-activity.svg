@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="40" viewBox="0 0 840 40">
+<style>
+  text { font-family: 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'Courier New',monospace; font-size: 20px; font-weight: 700; letter-spacing: 2px; }
+  .cursor { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .dash { animation: march 1.5s linear infinite; }
+  @keyframes march { to { stroke-dashoffset: -12; } }
+</style>
+<text x="2" y="27" fill="#7ee787">&gt; ACTIVITY</text>
+<rect class="cursor" x="139" y="11" width="11" height="19" fill="#7ee787"/>
+<line class="dash" x1="161" y1="21" x2="838" y2="21" stroke="#7ee787" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 6"/>
+</svg>
